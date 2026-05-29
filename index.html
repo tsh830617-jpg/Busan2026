@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="釜山 2026">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#4A3728">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAYm0lEQVR4nO3dTXrbRtYGUDpPFmOvIFqDvYRvkFGvqkce9BKUNSgrUHbjb5CHDgIBJH6qCrfqnjNJtyyWSmSp7osLEPx0o4ivv33+cfUcALL448+/Pl09h955Alco6ADjEBg+Sv+EKPQAeWUOBul+cQUfgDWZAkGKX1TRB2Cv0cPAsL+cog9AKSOGgeF+IYUfgFpGCgJD/CKKPgCt9R4Gup68wg/A1XoNAl1OWuEHIJregkBXk1X4AYiulyDQxSQVfgB6Ez0I/HL1BJ5R/AHoUfT6FTadRH/iAGCriN2AkB0AxR+AkUSsa6ESScQnCABKitINCNMBUPwByCBKvbs8hUR5IgCgtSu7AZd2ABR/ADK7sg5eFgAUfwC4rh5eEgAUfwD4xxV1sXkAUPwB4KPW9bFpAFD8AWBdyzrZLAAo/gDwXKt6Wf3tBwo/ABxT822CYW4EBAC0UzUAOPoHgONq1tFqAUDxB4DzatXTKgFA8QeAcmrU1eIBQPEHgPJK19eiAUDxB4B6StbZYgFA8QeA+krV2yIBQPEHgHZK1F33AQCAhE4HAEf/ANDe2fp7KgAo/gBwnTN12CkAAEjocABw9A8A1ztajw8FAMUfAOI4UpedAgCAhHYHAEf/ABDP3vq8KwAo/gAQ15467RQAACS0OQA4+geA+LbWax0AAEhoUwBw9A8A/dhSt3UAACChpwHA0T8A9OdZ/dYBAICEHgYAR/8A0K9HdVwHAAASEgAAIKHVAKD9DwD9W6vnOgAAkNBiAHD0DwDjWKrrOgAAkJAAAAAJfQgA2v8AMJ55fdcBAICEBAAASOhfAUD7HwDGNa3zOgAAkJAAAAAJCQAAkNDPAOD8PwCM717vdQAAICEBAAASEgAAICEBAAASEgAAIKFPt5t3AABANjoAAJCQAAAACQkAAJCQAAAACQkAAJCQAAAACQkAAJCQAAAACQkAAJCQAAAACQkAAJDQLz4HAADy0QEAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIR+vXoC0Nrr2/uHr317+XLBTOiNtcNIdAAAICEBAAASEgAAICEBAAASchEg3XJBFkdZO6ADwMBe396/Xz0H+mX9MDoBgCHdN2+bOEdYP2QgAAA8IAQwKgGA4cw3bBs4e1gvZCEAMJTp5v3t5cvvV86F/szXz30NCQWMSABgJB+Kvw2cI4RHMhAAGI6izxFr68V6YlQCAKNYPO9v02ajD92j17f379YPIxMAGMGm8/42c55ZO9qfrCtriGEIAPRuuiFr1XLEw/ViPTEqAYBRfDjyn17FfWczZ8386H++dnQBGI0AQM8+bMQKPDs9XC8LpwSEAIbhw4Do0qzQLx79T4/kBAMWrJ4+smbIQAeA7jwo/osb9sJGbmNnau97/nUBGIIAQM8Wi//S0ZsbuzCzevpovn7cB4BRCQB05dkmvFbodQG4e3b66Mn3zx9nHdEtAYBuPLjP/+JNgJbeBQATH9bQ/NqR+z96BwAjEgDowsYP+fnwlr/Xt/fvD77fZp7MytH84tv+NnBqgK4JAHRlYZPetPnqBLCl9f/oXQC6AIzm09ffPv+4ehLwyMar/ueb8++z/z3//qXxfvr28mXnLIns9e39dvu4Hpa+9mjNLK2pD4+xduiFDgChbbxga+nrSxv1o+9jbFte52drZm0MnQG6JAAQ1pPz/qvncm+Pr+x2KiCZDR2kI2tCsad7AgDhPTl/f2TzPnQdAd17tFbOhIHp46wluuFWwIS0dGX1/dzqhnsB3M/5Lp6Pvf/b0tiMZdZFWvr6/AN/loZZuy3w99vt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">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAYm0lEQVR4nO3dTXrbRtYGUDpPFmOvIFqDvYRvkFGvqkce9BKUNSgrUHbjb5CHDgIBJH6qCrfqnjNJtyyWSmSp7osLEPx0o4ivv33+cfUcALL448+/Pl09h955Alco6ADjEBg+Sv+EKPQAeWUOBul+cQUfgDWZAkGKX1TRB2Cv0cPAsL+cog9AKSOGgeF+IYUfgFpGCgJD/CKKPgCt9R4Gup68wg/A1XoNAl1OWuEHIJregkBXk1X4AYiulyDQxSQVfgB6Ez0I/HL1BJ5R/AHoUfT6FTadRH/iAGCriN2AkB0AxR+AkUSsa6ESScQnCABKitINCNMBUPwByCBKvbs8hUR5IgCgtSu7AZd2ABR/ADK7sg5eFgAUfwC4rh5eEgAUfwD4xxV1sXkAUPwB4KPW9bFpAFD8AWBdyzrZLAAo/gDwXKt6Wf3tBwo/ABxT822CYW4EBAC0UzUAOPoHgONq1tFqAUDxB4DzatXTKgFA8QeAcmrU1eIBQPEHgPJK19eiAUDxB4B6StbZYgFA8QeA+krV2yIBQPEHgHZK1F33AQCAhE4HAEf/ANDe2fp7KgAo/gBwnTN12CkAAEjocABw9A8A1ztajw8FAMUfAOI4UpedAgCAhHYHAEf/ABDP3vq8KwAo/gAQ15467RQAACS0OQA4+geA+LbWax0AAEhoUwBw9A8A/dhSt3UAACChpwHA0T8A9OdZ/dYBAICEHgYAR/8A0K9HdVwHAAASEgAAIKHVAKD9DwD9W6vnOgAAkNBiAHD0DwDjWKrrOgAAkJAAAAAJfQgA2v8AMJ55fdcBAICEBAAASOhfAUD7HwDGNa3zOgAAkJAAAAAJCQAAkNDPAOD8PwCM717vdQAAICEBAAASEgAAICEBAAASEgAAIKFPt5t3AABANjoAAJCQAAAACQkAAJCQAAAACQkAAJCQAAAACQkAAJCQAAAACQkAAJCQAAAACQkAAJDQLz4HAADy0QEAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIQEAABISAAAgIR+vXoC0Nrr2/uHr317+XLBTOiNtcNIdAAAICEBAAASEgAAICEBAAASchEg3XJBFkdZO6ADwMBe396/Xz0H+mX9MDoBgCHdN2+bOEdYP2QgAAA8IAQwKgGA4cw3bBs4e1gvZCEAMJTp5v3t5cvvV86F/szXz30NCQWMSABgJB+Kvw2cI4RHMhAAGI6izxFr68V6YlQCAKNYPO9v02ajD92j17f379YPIxMAGMGm8/42c55ZO9qfrCtriGEIAPRuuiFr1XLEw/ViPTEqAYBRfDjyn17FfWczZ8386H++dnQBGI0AQM8+bMQKPDs9XC8LpwSEAIbhw4Do0qzQLx79T4/kBAMWrJ4+smbIQAeA7jwo/osb9sJGbmNnau97/nUBGIIAQM8Wi//S0ZsbuzCzevpovn7cB4BRCQB05dkmvFbodQG4e3b66Mn3zx9nHdEtAYBuPLjP/+JNgJbeBQATH9bQ/NqR+z96BwAjEgDowsYP+fnwlr/Xt/fvD77fZp7MytH84tv+NnBqgK4JAHRlYZPetPnqBLCl9f/oXQC6AIzm09ffPv+4ehLwyMar/ueb8++z/z3//qXxfvr28mXnLIns9e39dvu4Hpa+9mjNLK2pD4+xduiFDgChbbxga+nrSxv1o+9jbFte52drZm0MnQG6JAAQ1pPz/qvncm+Pr+x2KiCZDR2kI2tCsad7AgDhPTl/f2TzPnQdAd17tFbOhIHp46wluuFWwIS0dGX1/dzqhnsB3M/5Lp6Pvf/b0tiMZdZFWvr6/AN/loZZuy3w99vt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">
+<title>釜山六日遊 · 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<!-- Firebase Compat SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+<style>
+:root{
+  --cream:#F5F0E8;--warm-white:#FAF7F2;--sand:#EDE4D6;--taupe:#C4B5A0;
+  --mocha:#7A6558;--espresso:#4A3728;--accent:#8B6E5A;--accent-light:#C9A98A;
+  --text-primary:#2C1F17;--text-secondary:#7A6558;--text-light:#9E8E7E;
+  --border:#DDD5C8;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--cream);color:var(--text-primary);font-family:'Noto Sans TC',sans-serif;font-weight:300;min-height:100vh;}
+nav{position:fixed;top:0;left:0;right:0;z-index:300;background:rgba(245,240,232,0.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 1.5rem;height:58px;}
+.nav-logo{font-family:'Playfair Display',serif;font-size:1rem;color:var(--espresso);letter-spacing:.05em;white-space:nowrap;}
+.nav-tabs{display:flex;}
+.nav-tabs button{background:none;border:none;cursor:pointer;padding:.5rem .85rem;font-family:'Noto Sans TC',sans-serif;font-size:.75rem;font-weight:400;color:var(--text-secondary);letter-spacing:.05em;transition:color .2s;white-space:nowrap;border-bottom:2px solid transparent;}
+.nav-tabs button:hover{color:var(--espresso);}
+.nav-tabs button.active{color:var(--espresso);border-bottom-color:var(--accent);}
+.page{display:none;padding-top:58px;min-height:100vh;}
+.page.active{display:block;}
+.hero{background:linear-gradient(160deg,var(--espresso) 0%,var(--mocha) 40%,var(--accent) 70%,var(--accent-light) 100%);padding:3.5rem 2rem 2.5rem;text-align:center;position:relative;overflow:hidden;}
+.hero::before{content:'부산';position:absolute;bottom:-20px;right:-10px;font-size:11rem;font-weight:700;color:rgba(255,255,255,.04);font-family:'Noto Serif TC',serif;pointer-events:none;line-height:1;}
+.hero-sub{font-size:.68rem;letter-spacing:.3em;color:rgba(255,255,255,.6);text-transform:uppercase;margin-bottom:.7rem;}
+.hero-title{font-family:'Playfair Display',serif;font-size:2.8rem;color:#fff;font-weight:400;line-height:1.1;margin-bottom:.5rem;}
+.hero-dates{font-size:.82rem;color:rgba(255,255,255,.7);letter-spacing:.2em;} .hero-dates a, .hero a[x-apple-data-detectors]{color:rgba(255,255,255,.7)!important;text-decoration:none!important;}
+.weather-bar{background:var(--warm-white);border-bottom:1px solid var(--border);padding:.75rem 1.2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+.weather-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;font-size:.72rem;color:var(--text-secondary);padding:.4rem .5rem;text-align:center;border-right:1px solid var(--border);}
+.weather-item:last-child{border-right:none;}
+.weather-item .w-icon{font-size:1.1rem;line-height:1;}
+.weather-item .w-label{font-size:.62rem;color:var(--text-light);letter-spacing:.02em;}
+.weather-bold{font-weight:500;color:var(--text-primary);font-size:.75rem;}
+.section-wrap{max-width:900px;margin:0 auto;padding:2rem;}
+.section-title{font-family:'Playfair Display',serif;font-size:1.35rem;color:var(--espresso);margin-bottom:1.4rem;display:flex;align-items:center;gap:.8rem;}
+.section-title::after{content:'';flex:1;height:1px;background:var(--border);}
+.flight-card{background:var(--warm-white);border:1px solid var(--border);border-radius:12px;padding:1.4rem 1.5rem;margin-bottom:1rem;display:grid;grid-template-columns:1fr auto 1fr auto;align-items:center;gap:1rem;}
+.flight-code{font-size:1.9rem;font-weight:600;color:var(--espresso);font-family:'Playfair Display',serif;}
+.flight-time{font-size:.82rem;color:var(--text-secondary);margin-top:.2rem;}
+.flight-arrow{display:flex;flex-direction:column;align-items:center;gap:.25rem;}
+.flight-arrow .line{display:flex;align-items:center;gap:.25rem;color:var(--taupe);}
+.flight-arrow .line::before,.flight-arrow .line::after{content:'';height:1px;width:36px;background:var(--taupe);}
+.flight-num{font-size:.7rem;color:var(--text-light);letter-spacing:.1em;}
+.flight-badge{background:var(--sand);border-radius:20px;padding:.45rem .9rem;font-size:.76rem;color:var(--mocha);text-align:center;}
+.flight-badge .label{font-size:.62rem;color:var(--text-light);margin-bottom:.15rem;}
+.hotel-cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.hotel-card{background:var(--warm-white);border:1px solid var(--border);border-radius:12px;padding:1.4rem;position:relative;overflow:hidden;}
+.hotel-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:var(--accent);}
+.hotel-night{font-size:.63rem;letter-spacing:.15em;color:var(--text-light);text-transform:uppercase;margin-bottom:.4rem;}
+.hotel-name{font-size:.93rem;font-weight:500;color:var(--espresso);margin-bottom:.25rem;}
+.hotel-kr{font-size:.73rem;color:var(--text-secondary);margin-bottom:.7rem;}
+.hotel-detail{font-size:.77rem;color:var(--text-secondary);line-height:1.9;}
+.hotel-detail span{display:block;}
+.divider{height:1px;background:var(--border);margin:1.5rem 0;}
+/* ITINERARY */
+.itin-page-header{background:linear-gradient(135deg,var(--espresso),var(--mocha));padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;}
+.edit-page-btn{background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:8px;padding:.45rem 1rem;color:rgba(255,255,255,0.9);font-size:.75rem;cursor:pointer;font-family:'Noto Sans TC',sans-serif;display:flex;align-items:center;gap:.4rem;transition:background .2s;}
+.edit-page-btn:hover{background:rgba(255,255,255,0.25);}
+.edit-page-btn svg{width:14px;height:14px;}
+.day-nav{background:var(--warm-white);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;overflow-x:auto;scrollbar-width:none;}
+.day-nav::-webkit-scrollbar{display:none;}
+.day-btn{background:none;border:none;cursor:pointer;padding:.9rem 1.1rem;font-family:'Noto Sans TC',sans-serif;font-size:.75rem;color:var(--text-secondary);white-space:nowrap;transition:all .2s;border-bottom:2px solid transparent;line-height:1.4;}
+.day-btn:hover{color:var(--espresso);}
+.day-btn.active{color:var(--espresso);border-bottom-color:var(--accent);font-weight:500;}
+.day-content{display:none;}
+.day-content.active{display:block;}
+.day-header{background:linear-gradient(135deg,var(--espresso),var(--mocha));padding:1.8rem 2rem;color:white;display:flex;align-items:center;justify-content:space-between;}
+.day-header-left .day-label{font-size:.63rem;letter-spacing:.25em;opacity:.6;text-transform:uppercase;}
+.day-header-left .day-date{font-family:'Playfair Display',serif;font-size:1.8rem;margin:.2rem 0;}
+.day-header-left .day-theme{font-size:.82rem;opacity:.8;}
+.day-num{font-family:'Playfair Display',serif;font-size:4.5rem;opacity:.1;line-height:1;}
+.timeline{padding:1.2rem 2rem;max-width:900px;margin:0 auto;}
+.tl-item{display:grid;grid-template-columns:72px 32px 1fr auto;gap:.8rem;align-items:start;padding:.9rem 0;border-bottom:1px solid var(--border);}
+.tl-item:last-child{border-bottom:none;}
+.tl-time{font-size:.72rem;color:var(--text-light);padding-top:.3rem;}
+.tl-icon{width:28px;height:28px;min-width:28px;background:var(--sand);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--mocha);}
+.tl-icon svg{width:13px;height:13px;}
+.tl-title{font-size:.88rem;font-weight:500;color:var(--espresso);margin-bottom:.18rem;line-height:1.4;}
+.tl-detail{font-size:.76rem;color:var(--text-secondary);line-height:1.75;white-space:pre-line;}
+.tl-tag{font-size:.62rem;padding:.18rem .55rem;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:.2rem;}
+.tl-tag.food{background:#F0E8D8;color:#8B5E3C;}
+.tl-tag.sight{background:#E8EFE0;color:#5A7040;}
+.tl-tag.shop{background:#E8E0EF;color:#6A5A8B;}
+.tl-tag.hotel{background:#E0EBF0;color:#3C6A8B;}
+.tl-tag.transport{background:#F0EDE8;color:#8B7A5A;}
+.tl-tag.culture{background:#EFE8F0;color:#7A5A8B;}
+.add-item-wrap{padding:0 2rem 1.8rem;max-width:900px;margin:0 auto;}
+.add-item-btn{width:100%;background:none;border:1px dashed var(--border);border-radius:8px;padding:.75rem;font-size:.78rem;color:var(--text-light);cursor:pointer;transition:all .2s;font-family:'Noto Sans TC',sans-serif;}
+.add-item-btn:hover{border-color:var(--accent);color:var(--accent);background:var(--warm-white);}
+/* LUGGAGE */
+.lug-page-header{background:linear-gradient(135deg,var(--espresso),var(--mocha));padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;}
+.lug-wrap{max-width:900px;margin:0 auto;padding:2rem;}
+.lug-section{margin-bottom:1.8rem;}
+.lug-section-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:.9rem;padding-bottom:.45rem;border-bottom:1px solid var(--border);}
+.lug-section-title{font-size:.68rem;letter-spacing:.2em;color:var(--text-light);text-transform:uppercase;}
+.checklist{list-style:none;}
+.check-item{display:flex;align-items:center;gap:.75rem;padding:.52rem 0;border-bottom:1px solid rgba(196,181,160,0.3);}
+.check-item:last-child{border-bottom:none;}
+.check-box{width:19px;height:19px;min-width:19px;border:1.5px solid var(--taupe);border-radius:4px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s;background:white;flex-shrink:0;}
+.check-box.checked{background:var(--accent);border-color:var(--accent);}
+.check-box.checked::after{content:'✓';color:white;font-size:.65rem;}
+.check-label{font-size:.83rem;color:var(--text-primary);flex:1;cursor:pointer;}
+.check-label.done{text-decoration:line-through;color:var(--text-light);}
+.add-check-row{display:flex;gap:.5rem;margin-top:.75rem;}
+.add-check-input{flex:1;background:var(--warm-white);border:1px solid var(--border);border-radius:6px;padding:.45rem .75rem;font-size:.8rem;font-family:'Noto Sans TC',sans-serif;color:var(--text-primary);outline:none;}
+.add-check-input:focus{border-color:var(--accent);}
+.add-check-btn{background:var(--accent);border:none;border-radius:6px;padding:.45rem .9rem;color:white;font-size:.78rem;cursor:pointer;font-family:'Noto Sans TC',sans-serif;white-space:nowrap;}
+/* BUDGET */
+.budget-wrap{max-width:900px;margin:0 auto;padding:2rem;}
+.exchange-card{background:linear-gradient(135deg,var(--espresso),var(--mocha));border-radius:12px;padding:1.4rem;color:white;margin-bottom:1.5rem;}
+.exchange-title{font-size:.68rem;letter-spacing:.2em;opacity:.6;margin-bottom:.9rem;text-transform:uppercase;}
+.exchange-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:1rem;align-items:center;}
+.exchange-label{font-size:.63rem;opacity:.6;margin-bottom:.25rem;letter-spacing:.1em;}
+.exchange-input{width:100%;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:.6rem .9rem;color:white;font-size:.95rem;font-family:'Noto Sans TC',sans-serif;outline:none;}
+.exchange-input::placeholder{opacity:.45;}
+.exchange-arrow{font-size:1.1rem;opacity:.7;text-align:center;}
+.exchange-rate{font-size:.72rem;opacity:.55;margin-top:.5rem;text-align:right;}
+.exchange-result{font-size:.8rem;opacity:.75;margin-top:.3rem;}
+.budget-summary{background:var(--warm-white);border:1px solid var(--border);border-radius:12px;padding:1.3rem;margin-bottom:1.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+.budget-stat-label{font-size:.68rem;color:var(--text-light);letter-spacing:.1em;margin-bottom:.25rem;}
+.budget-stat-value{font-size:1.25rem;font-weight:500;color:var(--espresso);font-family:'Playfair Display',serif;}
+.budget-stat-sub{font-size:.68rem;color:var(--text-light);margin-top:.15rem;}
+.add-expense-form{background:var(--warm-white);border:1px solid var(--border);border-radius:12px;padding:1.3rem;margin-bottom:1.5rem;}
+.form-row{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:.75rem;align-items:end;}
+.form-group label{font-size:.68rem;color:var(--text-light);display:block;margin-bottom:.25rem;}
+.form-input,.form-select{width:100%;background:var(--cream);border:1px solid var(--border);border-radius:6px;padding:.45rem .75rem;font-size:.8rem;font-family:'Noto Sans TC',sans-serif;color:var(--text-primary);outline:none;}
+.form-input:focus,.form-select:focus{border-color:var(--accent);}
+.submit-btn{background:var(--espresso);border:none;border-radius:6px;padding:.45rem 1.1rem;color:white;font-size:.8rem;cursor:pointer;white-space:nowrap;font-family:'Noto Sans TC',sans-serif;}
+.budget-table{width:100%;border-collapse:collapse;}
+.budget-table th{font-size:.68rem;letter-spacing:.1em;color:var(--text-light);padding:.45rem 1rem;text-align:left;border-bottom:1px solid var(--border);font-weight:400;}
+.budget-table td{padding:.75rem 1rem;font-size:.82rem;border-bottom:1px solid rgba(196,181,160,.3);color:var(--text-primary);}
+.budget-table tr:last-child td{border-bottom:none;}
+.budget-table .amount{font-weight:500;color:var(--espresso);}
+.budget-table .note{font-size:.7rem;color:var(--text-light);}
+.status-paid{font-size:.63rem;background:#E8EFE0;color:#5A7040;padding:.18rem .5rem;border-radius:10px;}
+.status-pending{font-size:.63rem;background:#F0EDE8;color:#8B7A5A;padding:.18rem .5rem;border-radius:10px;}
+/* OTHER */
+.other-wrap{max-width:900px;margin:0 auto;padding:2rem;}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-bottom:1.5rem;}
+.info-card{background:var(--warm-white);border:1px solid var(--border);border-radius:12px;padding:1.3rem;}
+.info-card-title{font-family:'Playfair Display',serif;font-size:1rem;color:var(--espresso);margin-bottom:.9rem;padding-bottom:.45rem;border-bottom:1px solid var(--border);}
+.info-item{margin-bottom:.7rem;}
+.info-item-label{font-size:.67rem;color:var(--text-light);letter-spacing:.1em;margin-bottom:.15rem;}
+.info-item-value{font-size:.82rem;color:var(--text-primary);line-height:1.6;}
+.tax-card{background:var(--warm-white);border:1px solid var(--border);border-radius:12px;padding:1.4rem;margin-bottom:1.4rem;}
+.tax-step{display:flex;gap:.9rem;margin-bottom:.9rem;align-items:start;}
+.tax-step-num{width:22px;height:22px;min-width:22px;background:var(--accent);border-radius:50%;color:white;font-size:.68rem;display:flex;align-items:center;justify-content:center;font-weight:500;}
+.tax-step-content{font-size:.81rem;color:var(--text-secondary);line-height:1.7;}
+.tax-step-content strong{color:var(--text-primary);font-weight:500;}
+.memo-area{width:100%;background:var(--warm-white);border:1px solid var(--border);border-radius:12px;padding:1.3rem;font-size:.83rem;font-family:'Noto Sans TC',sans-serif;color:var(--text-primary);line-height:1.8;resize:vertical;min-height:140px;outline:none;}
+.memo-area:focus{border-color:var(--accent);}
+.todo-wrap{background:var(--warm-white);border:1px solid var(--border);border-radius:12px;padding:1.3rem;}
+/* EDIT DRAWER */
+.edit-backdrop{display:none;position:fixed;inset:0;background:rgba(44,31,23,.35);z-index:400;}
+.edit-backdrop.open{display:block;}
+.edit-drawer{position:fixed;top:58px;right:-420px;width:390px;height:calc(100vh - 58px);background:var(--warm-white);border-left:1px solid var(--border);box-shadow:-6px 0 28px rgba(44,31,23,.14);z-index:401;transition:right .3s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;overflow:hidden;}
+.edit-drawer.open{right:0;}
+.drawer-header{padding:1.1rem 1.4rem;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-shrink:0;}
+.drawer-header-title{font-family:'Playfair Display',serif;font-size:1rem;color:var(--espresso);}
+.drawer-close-btn{background:none;border:none;cursor:pointer;color:var(--text-light);font-size:1.1rem;width:30px;height:30px;display:flex;align-items:center;justify-content:center;border-radius:6px;transition:background .2s;}
+.drawer-close-btn:hover{background:var(--sand);}
+.drawer-body{flex:1;overflow-y:auto;padding:.5rem 0;scrollbar-width:thin;}
+.drawer-footer{padding:1rem 1.4rem;border-top:1px solid var(--border);flex-shrink:0;}
+.drawer-add-btn{width:100%;background:var(--espresso);border:none;border-radius:8px;padding:.65rem;color:white;font-size:.8rem;cursor:pointer;font-family:'Noto Sans TC',sans-serif;transition:opacity .2s;}
+.drawer-add-btn:hover{opacity:.85;}
+.drawer-sec-label{font-size:.65rem;letter-spacing:.18em;color:var(--text-light);text-transform:uppercase;padding:.7rem 1.4rem .3rem;}
+.drawer-item{display:flex;align-items:center;gap:.6rem;padding:.65rem 1.4rem;border-bottom:1px solid rgba(196,181,160,.25);transition:background .15s;}
+.drawer-item:hover{background:rgba(237,228,214,.3);}
+.d-icon{width:24px;height:24px;min-width:24px;background:var(--sand);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--mocha);}
+.d-icon svg{width:11px;height:11px;}
+.d-info{flex:1;min-width:0;}
+.d-title{font-size:.8rem;color:var(--text-primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.d-sub{font-size:.68rem;color:var(--text-light);margin-top:.1rem;}
+.d-actions{display:flex;gap:.2rem;flex-shrink:0;}
+.d-btn{background:none;border:none;cursor:pointer;width:26px;height:26px;display:flex;align-items:center;justify-content:center;border-radius:5px;color:var(--text-light);transition:all .15s;font-size:.8rem;}
+.d-btn:hover{background:var(--sand);color:var(--espresso);}
+.d-btn.del:hover{background:#fce8e8;color:#c0392b;}
+.icon-picker-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:.4rem;margin-top:.3rem;}
+.icon-opt{border:1.5px solid var(--border);border-radius:7px;padding:.4rem .2rem;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:.25rem;transition:all .15s;background:var(--cream);}
+.icon-opt:hover,.icon-opt.sel{border-color:var(--accent);background:rgba(139,110,90,.08);}
+.icon-opt svg{width:15px;height:15px;color:var(--mocha);}
+.icon-opt span{font-size:.52rem;color:var(--text-light);text-align:center;}
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(44,31,23,.5);z-index:500;align-items:center;justify-content:center;}
+.modal-overlay.open{display:flex;}
+.modal{background:var(--warm-white);border-radius:14px;padding:1.8rem;width:90%;max-width:480px;box-shadow:0 20px 60px rgba(44,31,23,.2);max-height:90vh;overflow-y:auto;}
+.modal-title{font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--espresso);margin-bottom:1.3rem;}
+.modal-field{margin-bottom:.9rem;}
+.modal-field label{font-size:.7rem;color:var(--text-light);display:block;margin-bottom:.25rem;}
+.modal-field input,.modal-field textarea,.modal-field select{width:100%;background:var(--cream);border:1px solid var(--border);border-radius:7px;padding:.55rem .8rem;font-size:.82rem;font-family:'Noto Sans TC',sans-serif;color:var(--text-primary);outline:none;}
+.modal-field input:focus,.modal-field textarea:focus,.modal-field select:focus{border-color:var(--accent);}
+.modal-field textarea{min-height:70px;resize:vertical;}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.3rem;}
+.btn-cancel{background:none;border:1px solid var(--border);border-radius:7px;padding:.45rem 1.1rem;font-size:.8rem;cursor:pointer;color:var(--text-secondary);font-family:'Noto Sans TC',sans-serif;}
+.btn-save{background:var(--espresso);border:none;border-radius:7px;padding:.45rem 1.3rem;font-size:.8rem;cursor:pointer;color:white;font-family:'Noto Sans TC',sans-serif;}
+/* SYNC STATUS */
+#sync-pill{position:fixed;bottom:1.2rem;right:1.2rem;font-size:.7rem;padding:.3rem .85rem;border-radius:20px;background:var(--warm-white);border:1px solid var(--border);color:var(--text-light);z-index:600;box-shadow:0 2px 10px rgba(44,31,23,.1);transition:all .3s;pointer-events:none;}
+/* LOADING OVERLAY */
+#loading-overlay{position:fixed;inset:0;background:var(--cream);z-index:900;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;}
+#loading-overlay .logo{font-family:'Playfair Display',serif;font-size:2rem;color:var(--espresso);}
+#loading-overlay .sub{font-size:.78rem;color:var(--text-light);letter-spacing:.15em;}
+.spinner{width:28px;height:28px;border:2px solid var(--border);border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg);}}
+@media(max-width:640px){
+  .hotel-cards,.info-grid{grid-template-columns:1fr;}
+  .budget-summary{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr 1fr;}
+  .flight-card{grid-template-columns:1fr auto 1fr;}
+  .flight-badge{display:none;}
+  .edit-drawer{width:100%;}
+  .hero-title{font-size:2.2rem;}
+  nav{padding:0 1rem;}
+  .nav-tabs button{padding:.5rem .6rem;font-size:.7rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- LOADING -->
+<div id="loading-overlay">
+  <div class="logo">釜山 · Busan 2026</div>
+  <div class="spinner"></div>
+  <div class="sub">載入行程資料...</div>
+</div>
+
+<nav>
+  <div class="nav-logo">釜山 · Busan 2026</div>
+  <ul class="nav-tabs">
+    <button class="active" onclick="showPage('home')">首頁</button>
+    <button onclick="showPage('itinerary')">行程</button>
+    <button onclick="showPage('luggage')">行李</button>
+    <button onclick="showPage('budget')">記帳</button>
+    <button onclick="showPage('other')">其他</button>
+  </ul>
+</nav>
+
+<!-- HOME -->
+<div id="page-home" class="page active">
+  <div class="hero">
+    <div class="hero-sub">Family Trip · Korea</div>
+    <div class="hero-title">釜山六日遊</div>
+    <div class="hero-dates"><span style="color:rgba(255,255,255,.7);text-decoration:none !important;-webkit-text-decoration:none;">2026 &nbsp;·&nbsp; 06/16 — 06/21</span></div>
+    <svg viewBox="0 0 320 88" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:92%;max-width:340px;display:block;margin:1.8rem auto 0;opacity:.28;" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="12" y1="60" x2="308" y2="60" stroke="white" stroke-width="2.5"/>
+      <line x1="12" y1="64" x2="308" y2="64" stroke="white" stroke-width="1" opacity=".5"/>
+      <line x1="96" y1="60" x2="96" y2="16" stroke="white" stroke-width="2.2"/>
+      <line x1="107" y1="60" x2="107" y2="14" stroke="white" stroke-width="2.2"/>
+      <line x1="91" y1="24" x2="112" y2="24" stroke="white" stroke-width="1.5"/>
+      <line x1="91" y1="32" x2="112" y2="32" stroke="white" stroke-width="1"/>
+      <line x1="213" y1="60" x2="213" y2="16" stroke="white" stroke-width="2.2"/>
+      <line x1="224" y1="60" x2="224" y2="14" stroke="white" stroke-width="2.2"/>
+      <line x1="208" y1="24" x2="229" y2="24" stroke="white" stroke-width="1.5"/>
+      <line x1="208" y1="32" x2="229" y2="32" stroke="white" stroke-width="1"/>
+      <line x1="101" y1="17" x2="32"  y2="60" stroke="white" stroke-width=".9"/>
+      <line x1="101" y1="19" x2="50"  y2="60" stroke="white" stroke-width=".9"/>
+      <line x1="101" y1="21" x2="67"  y2="60" stroke="white" stroke-width=".9"/>
+      <line x1="101" y1="23" x2="82"  y2="60" stroke="white" stroke-width=".9"/>
+      <line x1="101" y1="17" x2="138" y2="60" stroke="white" stroke-width=".9"/>
+      <line x1="101" y1="19" x2="150" y2="60" stroke="white" stroke-width=".9"/>
+      <line x1="101" y1="21" x2="161" y2="60" stroke="white" stroke-width=".9"/>
+      <line x1="218" y1="17" x2="159" y2="60" stroke="white" stroke-width=".9"/>
+      <line x1="218" y1="19" x2="170" y2="60" stroke="white" stroke-width=".9"/>
+      <line x1="218" y1="21" x2="181" y2="60" stroke="white" stroke-width=".9"/>
+      <line x1="218" y1="17" x2="270" y2="60" stroke="white" stroke-width=".9"/>
+      <line x1="218" y1="19" x2="254" y2="60" stroke="white" stroke-width=".9"/>
+      <line x1="218" y1="21" x2="239" y2="60" stroke="white" stroke-width=".9"/>
+      <line x1="218" y1="23" x2="288" y2="60" stroke="white" stroke-width=".9"/>
+      <path d="M0 73 Q25 69 50 73 Q75 77 100 73 Q125 69 150 73 Q175 77 200 73 Q225 69 250 73 Q275 77 300 74 Q310 73 320 74" stroke="white" stroke-width="1" opacity=".45"/>
+      <path d="M0 81 Q30 77 60 81 Q90 85 120 81 Q150 77 180 81 Q210 85 240 81 Q265 78 290 81 Q305 83 320 81" stroke="white" stroke-width=".8" opacity=".28"/>
+    </svg>
+  </div>
+  <div class="weather-bar">
+    <div class="weather-item">
+      <span class="w-icon">☀️</span>
+      <span class="weather-bold">六月天氣</span>
+      <span class="w-label">釜山</span>
+    </div>
+    <div class="weather-item">
+      <span class="w-icon">🌡️</span>
+      <span class="weather-bold">22–28°C</span>
+      <span class="w-label">平均氣溫</span>
+    </div>
+    <div class="weather-item">
+      <span class="w-icon">💧</span>
+      <span class="weather-bold">雨具必備</span>
+      <span class="w-label">濕度偏高</span>
+    </div>
+    <div class="weather-item">
+      <span class="w-icon">🌊</span>
+      <span class="weather-bold">薄外套</span>
+      <span class="w-label">海風明顯</span>
+    </div>
+  </div>
+  <div class="section-wrap">
+    <div class="section-title">✈️ 航班資訊</div>
+    <div class="flight-card">
+      <div><div class="flight-code">TPE</div><div class="flight-time">16:40 出發</div></div>
+      <div class="flight-arrow"><div class="flight-num">IT606</div><div class="line">✈</div><div class="flight-num">3h 15m</div></div>
+      <div><div class="flight-code">PUS</div><div class="flight-time">19:55 抵達</div></div>
+      <div class="flight-badge"><div class="label">訂位代號</div><strong>I96W8D</strong><br><div class="label" style="margin-top:.2rem">6/16 週二</div></div>
+    </div>
+    <div class="flight-card">
+      <div><div class="flight-code">PUS</div><div class="flight-time">20:45 出發</div></div>
+      <div class="flight-arrow"><div class="flight-num">IT607</div><div class="line">✈</div><div class="flight-num">1h 25m</div></div>
+      <div><div class="flight-code">TPE</div><div class="flight-time">22:10 抵達</div></div>
+      <div class="flight-badge"><div class="label">訂位代號</div><strong>I96W8D</strong><br><div class="label" style="margin-top:.2rem">6/21 週日</div></div>
+    </div>
+    <div style="background:var(--warm-white);border:1px solid var(--border);border-radius:8px;padding:.9rem 1.3rem;font-size:.78rem;color:var(--text-secondary);display:flex;gap:2rem;flex-wrap:wrap;">
+      <span>🧳 託運 20kg／人</span><span>👜 手提 10kg／人</span><span>💺 座位 9A</span><span>🏷️ 虎航 TigerAir</span>
+    </div>
+    <div class="divider"></div>
+    <div class="section-title">🏠 住宿資訊</div>
+    <div class="hotel-cards">
+      <div class="hotel-card">
+        <div class="hotel-night">Day 1–3 · 6/16–6/19</div>
+        <div class="hotel-name">Elmomento Gwangan Residence</div>
+        <div class="hotel-kr">광안엘모멘토광안레지던스</div>
+        <div class="hotel-detail">
+          <span>📍 廣安里 (Gwangalli)</span>
+          <span>🏢 Check-in：20F 辦公室</span>
+          <span>🧳 行李寄放：9F</span>
+          <span>💰 TWD 8,405（6/7 扣款）</span>
+        </div>
+      </div>
+      <div class="hotel-card">
+        <div class="hotel-night">Day 4–6 · 6/19–6/21</div>
+        <div class="hotel-name">Urbanstay Seomyeon</div>
+        <div class="hotel-kr">서면 어반스테이</div>
+        <div class="hotel-detail">
+          <span>📍 西面 (Seomyeon)</span>
+          <span>🚇 西面站 12 號出口（有電梯）</span>
+          <span>🕓 Check-in：16:00</span>
+          <span>💰 TWD 3,835（6/12 扣款）</span>
+        </div>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="section-title">🚇 回機場交通</div>
+    <div style="background:var(--warm-white);border:1px solid var(--border);border-radius:12px;padding:1.3rem;">
+      <div style="display:flex;gap:.7rem;align-items:center;flex-wrap:wrap;font-size:.82rem;color:var(--text-secondary);">
+        <span style="background:var(--sand);padding:.25rem .75rem;border-radius:20px;color:var(--mocha);">西面站</span>
+        <span style="color:var(--taupe)">→</span><span style="background:var(--sand);padding:.25rem .75rem;border-radius:20px;color:var(--mocha);">地鐵 2 號線</span>
+        <span style="color:var(--taupe)">→</span><span style="background:var(--sand);padding:.25rem .75rem;border-radius:20px;color:var(--mocha);">沙上站 사상</span>
+        <span style="color:var(--taupe)">→</span><span style="background:var(--sand);padding:.25rem .75rem;border-radius:20px;color:var(--mocha);">機場輕軌</span>
+        <span style="color:var(--taupe)">→</span><span style="background:#E8EFE0;padding:.25rem .75rem;border-radius:20px;color:#5A7040;">金海機場</span>
+      </div>
+      <div style="margin-top:.9rem;font-size:.76rem;color:var(--text-light);">⚠️ Uber 在釜山很便宜，也可考慮直接 Uber 到機場（約 40 分鐘）</div>
+    </div>
+  </div>
+</div>
+
+<!-- ITINERARY -->
+<div id="page-itinerary" class="page">
+  <div class="itin-page-header">
+    <div style="font-family:'Playfair Display',serif;font-size:1.6rem;color:white;">行程規劃</div>
+    <button class="edit-page-btn" onclick="openDrawer('itinerary')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+      編輯行程
+    </button>
+  </div>
+  <div class="day-nav" id="day-nav"></div>
+  <div id="itinerary-content"></div>
+</div>
+
+<!-- LUGGAGE -->
+<div id="page-luggage" class="page">
+  <div class="lug-page-header">
+    <div style="font-family:'Playfair Display',serif;font-size:1.6rem;color:white;">行李清單</div>
+    <button class="edit-page-btn" onclick="openDrawer('luggage')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+      編輯行李
+    </button>
+  </div>
+  <div class="lug-wrap" id="luggage-content"></div>
+</div>
+
+<!-- BUDGET -->
+<div id="page-budget" class="page">
+  <div style="background:linear-gradient(135deg,var(--espresso),var(--mocha));padding:1.5rem 2rem;color:white;">
+    <div style="font-size:.63rem;letter-spacing:.25em;opacity:.6;text-transform:uppercase;">Budget Tracker</div>
+    <div style="font-family:'Playfair Display',serif;font-size:1.8rem;margin:.25rem 0;">旅遊記帳</div>
+  </div>
+  <div class="budget-wrap">
+    <div class="exchange-card">
+      <div class="exchange-title">💱 換匯試算</div>
+      <div class="exchange-grid">
+        <div><div class="exchange-label">台幣 TWD</div><input class="exchange-input" type="number" id="twd-input" placeholder="輸入台幣" oninput="calcExchange('twd')"><div class="exchange-result" id="twd-result"></div></div>
+        <div class="exchange-arrow">⇄</div>
+        <div><div class="exchange-label">韓幣 KRW</div><input class="exchange-input" type="number" id="krw-input" placeholder="輸入韓幣" oninput="calcExchange('krw')"><div class="exchange-result" id="krw-result"></div></div>
+      </div>
+      <div class="exchange-rate">匯率參考：1 TWD ≈ 43.5 KRW</div>
+    </div>
+    <div style="background:rgba(139,110,90,.1);border:1px solid rgba(139,110,90,.3);border-radius:8px;padding:.9rem 1.3rem;margin-bottom:1.3rem;font-size:.8rem;color:var(--text-secondary);line-height:1.8;">
+      💡 建議兌換：<strong style="color:var(--espresso)">兩人台幣 10,000 元換韓幣</strong><br>
+      📍 推薦換匯地點：<strong style="color:var(--espresso)">金海機場旁 Money Bow</strong>（匯率較優）
+    </div>
+    <div class="budget-summary">
+      <div><div class="budget-stat-label">已支出 TWD</div><div class="budget-stat-value" id="stat-paid">$0</div><div class="budget-stat-sub">已確認費用</div></div>
+      <div><div class="budget-stat-label">待付 TWD</div><div class="budget-stat-value" id="stat-pending">$0</div><div class="budget-stat-sub">尚未支付</div></div>
+      <div><div class="budget-stat-label">總計 TWD</div><div class="budget-stat-value" id="stat-total">$0</div><div class="budget-stat-sub">所有費用合計</div></div>
+    </div>
+    <div class="add-expense-form">
+      <div style="font-size:.78rem;color:var(--text-secondary);margin-bottom:.9rem;">新增費用</div>
+      <div class="form-row">
+        <div class="form-group"><label>項目名稱</label><input class="form-input" id="exp-name" placeholder="例：機票"></div>
+        <div class="form-group"><label>金額 TWD</label><input class="form-input" id="exp-amount" type="number" placeholder="0"></div>
+        <div class="form-group"><label>狀態</label><select class="form-select" id="exp-status"><option value="paid">已付</option><option value="pending">待付</option></select></div>
+        <button class="submit-btn" onclick="addExpense()">新增</button>
+      </div>
+    </div>
+    <div style="background:var(--warm-white);border:1px solid var(--border);border-radius:12px;overflow:hidden;">
+      <table class="budget-table"><thead><tr><th>項目</th><th>金額 (TWD)</th><th>狀態</th><th></th></tr></thead><tbody id="budget-tbody"></tbody></table>
+    </div>
+  </div>
+</div>
+
+<!-- OTHER -->
+<div id="page-other" class="page">
+  <div style="background:linear-gradient(135deg,var(--espresso),var(--mocha));padding:1.5rem 2rem;color:white;">
+    <div style="font-size:.63rem;letter-spacing:.25em;opacity:.6;text-transform:uppercase;">Info &amp; Notes</div>
+    <div style="font-family:'Playfair Display',serif;font-size:1.8rem;margin:.25rem 0;">實用資訊</div>
+  </div>
+  <div class="other-wrap">
+    <div class="section-title">🆘 緊急聯絡資訊</div>
+    <div class="info-grid">
+      <div class="info-card"><div class="info-card-title">緊急電話</div>
+        <div class="info-item"><div class="info-item-label">韓國報警</div><div class="info-item-value"><strong>112</strong></div></div>
+        <div class="info-item"><div class="info-item-label">救護車 / 火警</div><div class="info-item-value"><strong>119</strong></div></div>
+        <div class="info-item"><div class="info-item-label">外國人求助熱線（24hr）</div><div class="info-item-value"><strong>1345</strong>（可說中文）</div></div>
+        <div class="info-item"><div class="info-item-label">旅遊服務熱線</div><div class="info-item-value"><strong>1330</strong>（24hr 多語言）</div></div>
+      </div>
+      <div class="info-card"><div class="info-card-title">台灣在韓聯絡</div>
+        <div class="info-item"><div class="info-item-label">駐韓台北代表部</div><div class="info-item-value">+82-2-399-2767</div></div>
+        <div class="info-item"><div class="info-item-label">緊急聯絡（夜間）</div><div class="info-item-value">+82-10-9080-0003</div></div>
+        <div class="info-item"><div class="info-item-label">外交部急難救助</div><div class="info-item-value">0800-085-095（台灣）</div></div>
+      </div>
+      <div class="info-card"><div class="info-card-title">醫療 / 遺失</div>
+        <div class="info-item"><div class="info-item-label">釜山大學醫院</div><div class="info-item-value">+82-51-240-7000</div></div>
+        <div class="info-item"><div class="info-item-label">護照遺失</div><div class="info-item-value">聯繫駐韓台北代表部補發</div></div>
+        <div class="info-item"><div class="info-item-label">信用卡遺失</div><div class="info-item-value">立即致電發卡行掛失</div></div>
+      </div>
+      <div class="info-card"><div class="info-card-title">實用 App</div>
+        <div class="info-item"><div class="info-item-label">地圖導航</div><div class="info-item-value">Naver Map（推薦）</div></div>
+        <div class="info-item"><div class="info-item-label">交通卡</div><div class="info-item-value">Tmoney（車站 / 超商儲值）</div></div>
+        <div class="info-item"><div class="info-item-label">入境快速通關</div><div class="info-item-value">Smart Pass</div></div>
+        <div class="info-item"><div class="info-item-label">計程車</div><div class="info-item-value">Uber（釜山很便宜！）</div></div>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="section-title">🧾 韓國退稅資訊</div>
+    <div class="tax-card">
+      <div style="font-size:.82rem;color:var(--text-secondary);margin-bottom:1.1rem;line-height:1.7;">韓國對遊客提供消費稅退稅服務（VAT 10%），可在購物後當場辦理或機場退稅。</div>
+      <div class="tax-step"><div class="tax-step-num">1</div><div class="tax-step-content"><strong>消費門檻</strong>：單店單次消費滿 <strong>₩30,000</strong> 以上可申請退稅</div></div>
+      <div class="tax-step"><div class="tax-step-num">2</div><div class="tax-step-content"><strong>索取退稅單</strong>：結帳時出示護照，請店員開立 Tax Refund Voucher</div></div>
+      <div class="tax-step"><div class="tax-step-num">3</div><div class="tax-step-content"><strong>即時退稅（推薦）</strong>：部分商店可即時現金退稅，在服務台辦理</div></div>
+      <div class="tax-step"><div class="tax-step-num">4</div><div class="tax-step-content"><strong>機場退稅</strong>：金海機場出發大廳有退稅窗口，出境前 <strong>預留 30 分鐘</strong></div></div>
+      <div class="tax-step"><div class="tax-step-num">5</div><div class="tax-step-content"><strong>退稅上限</strong>：每人最高可退 ₩500,000 以現金領取</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="section-title">📝 備忘錄</div>
+    <textarea class="memo-area" id="memo-area" oninput="debouncedMemoSync()" placeholder="在此輸入旅行備忘事項..."></textarea>
+    <div style="display:flex;justify-content:flex-end;margin-top:.5rem;">
+      <button onclick="saveMemo()" style="background:var(--accent);border:none;border-radius:6px;padding:.45rem 1.1rem;color:white;font-size:.78rem;cursor:pointer;font-family:'Noto Sans TC',sans-serif;" id="memo-save-btn">儲存備忘錄</button>
+    </div>
+    <div class="divider"></div>
+    <div class="section-title">✅ 行前待辦</div>
+    <div class="todo-wrap" id="todo-list"></div>
+    <div style="display:flex;gap:.5rem;margin-top:.75rem;">
+      <input class="add-check-input" id="todo-input" placeholder="新增待辦事項">
+      <button class="add-check-btn" onclick="addTodo()">新增</button>
+    </div>
+  </div>
+</div>
+
+<!-- EDIT BACKDROP + DRAWER -->
+<div class="edit-backdrop" id="edit-backdrop" onclick="closeDrawer()"></div>
+<div class="edit-drawer" id="edit-drawer">
+  <div class="drawer-header">
+    <span class="drawer-header-title" id="drawer-title">編輯</span>
+    <button class="drawer-close-btn" onclick="closeDrawer()">✕</button>
+  </div>
+  <div class="drawer-body" id="drawer-body"></div>
+  <div class="drawer-footer">
+    <button class="drawer-add-btn" id="drawer-add-btn">＋ 新增項目</button>
+  </div>
+</div>
+
+<!-- ITEM EDIT MODAL -->
+<div class="modal-overlay" id="item-modal">
+  <div class="modal">
+    <div class="modal-title" id="item-modal-title">編輯行程</div>
+    <div id="item-modal-fields"></div>
+    <div class="modal-actions">
+      <button class="btn-cancel" onclick="closeItemModal()">取消</button>
+      <button class="btn-save" onclick="saveItemModal()">儲存</button>
+    </div>
+  </div>
+</div>
+
+<!-- SYNC STATUS PILL -->
+<div id="sync-pill">🔄 連線中...</div>
+
+<script>
+// ============ FIREBASE INIT ============
+const firebaseConfig = {
+  apiKey: "AIzaSyBoY7yE0fG7IAbsv1z2xbjZNjv1BBO2Csw",
+  authDomain: "travel-554df.firebaseapp.com",
+  databaseURL: "https://travel-554df-default-rtdb.firebaseio.com",
+  projectId: "travel-554df",
+  storageBucket: "travel-554df.firebasestorage.app",
+  messagingSenderId: "141180821863",
+  appId: "1:141180821863:web:17c70737328600f013cfc2"
+};
+firebase.initializeApp(firebaseConfig);
+const DB = firebase.database();
+const ROOT = DB.ref('busan2026');
+
+// ============ SYNC STATE ============
+let pendingSync = false;
+let syncTimer = null;
+let memoTimer = null;
+
+function setSyncPill(state) {
+  const el = document.getElementById('sync-pill');
+  if (!el) return;
+  if (state === 'syncing') { el.textContent = '🔄 同步中'; el.style.color = 'var(--text-light)'; }
+  else if (state === 'ok') { el.textContent = '✅ 已同步'; el.style.color = '#5A7040'; }
+  else if (state === 'offline') { el.textContent = '📴 離線'; el.style.color = '#c0392b'; }
+}
+
+function getState() {
+  const todosArr = todos.map((t, i) => ({ text: t, done: !!todoState[i] }));
+  return {
+    itinerary: JSON.stringify(itineraryData),
+    luggage: JSON.stringify(luggageData),
+    expenses: JSON.stringify(expenses),
+    todos: JSON.stringify(todosArr),
+    memo: document.getElementById('memo-area') ? document.getElementById('memo-area').value : ''
+  };
+}
+
+function syncToFirebase() {
+  clearTimeout(syncTimer);
+  setSyncPill('syncing');
+  pendingSync = true;
+  syncTimer = setTimeout(() => {
+    ROOT.set(getState())
+      .then(() => {
+        setSyncPill('ok');
+        setTimeout(() => { pendingSync = false; }, 600);
+      })
+      .catch(() => { setSyncPill('offline'); pendingSync = false; });
+  }, 700);
+}
+
+function loadFromSnapshot(data) {
+  try {
+    if (data.itinerary) itineraryData = JSON.parse(data.itinerary);
+    if (data.luggage) luggageData = JSON.parse(data.luggage);
+    if (data.expenses) {
+      const e = JSON.parse(data.expenses);
+      expenses.length = 0;
+      e.forEach(x => expenses.push(x));
+    }
+    if (data.todos) {
+      const t = JSON.parse(data.todos);
+      todos.length = 0; todoState.length = 0;
+      t.forEach(x => { todos.push(x.text); todoState.push(!!x.done); });
+    }
+    if (data.memo !== undefined) {
+      const m = document.getElementById('memo-area');
+      if (m && document.activeElement !== m) m.value = data.memo;
+    }
+  } catch(e) { console.warn('Firebase parse error', e); }
+}
+
+function renderAll() {
+  renderItinerary();
+  renderLuggage();
+  renderBudget();
+  renderTodos();
+}
+
+// ============ SVG ICONS ============
+const ICONS = {
+  flight:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>`,
+  train:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="15" rx="3"/><line x1="6" y1="9" x2="18" y2="9"/><path d="M9 17l-2 5"/><path d="M15 17l2 5"/></svg>`,
+  car:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l3-6h10l3 6"/><rect x="2" y="12" width="20" height="7" rx="1.5"/><circle cx="7" cy="21" r="2"/><circle cx="17" cy="21" r="2"/><line x1="2" y1="15" x2="22" y2="15"/></svg>`,
+  food:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="9" y1="2" x2="9" y2="22"/><path d="M7 2v5a2 2 0 004 0V2"/><line x1="16" y1="2" x2="16" y2="22"/><path d="M14 2c0 3 2 5 2 5"/></svg>`,
+  hotel:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 22V9.5L12 3l9 6.5V22"/><line x1="3" y1="22" x2="21" y2="22"/><rect x="9" y="14" width="6" height="8"/></svg>`,
+  sight:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 017 7c0 4.5-7 13-7 13S5 13.5 5 9a7 7 0 017-7z"/><circle cx="12" cy="9" r="2.5"/></svg>`,
+  shop:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="13" rx="2"/><path d="M9 8V5a3 3 0 016 0v3"/></svg>`,
+  coffee:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14v8a4 4 0 01-4 4H9a4 4 0 01-4-4V8z"/><path d="M19 10h2a2 2 0 110 4h-2"/><line x1="4" y1="22" x2="20" y2="22"/></svg>`,
+  culture:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8L12 2l10 6"/><rect x="3" y="8" width="18" height="12" rx="1"/><line x1="3" y1="13" x2="21" y2="13"/></svg>`,
+  ticket:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="2"/><line x1="9" y1="7" x2="9" y2="17"/><line x1="15" y1="7" x2="15" y2="17"/></svg>`,
+};
+const ICON_LABELS={flight:'飛機',train:'地鐵',car:'計程車',food:'餐飲',hotel:'住宿',sight:'景點',shop:'購物',coffee:'咖啡廳',culture:'展覽',ticket:'票券'};
+const CAT_TAGS={food:'food',hotel:'hotel',sight:'sight',shop:'shop',transport:'transport',culture:'culture',ticket:'sight'};
+
+// ============ DEFAULT DATA ============
+let currentDay=0, currentPage='home', drawerMode=null, editingCtx=null, selectedIcon='sight';
+
+let itineraryData=[
+  {label:'Day 01 · 週二',date:'6月16日',theme:'抵達釜山 · 廣安里初夜',items:[
+    {id:1,time:'16:40',icon:'flight',cat:'transport',title:'桃園機場出發 IT606',detail:'TPE → PUS，預計 19:55 抵達金海機場'},
+    {id:2,time:'出關後',icon:'train',cat:'transport',title:'機場輕軌至沙上站',detail:'出關右轉 → 3 號門 → 機場輕軌 사상 → 地鐵 2 號線 → 금련산역 寄行李'},
+    {id:3,time:'晚間',icon:'hotel',cat:'hotel',title:'Elmomento Gwangan Residence Check-in',detail:'廣安里 · Check-in 在 20F 辦公室'},
+    {id:4,time:'晚餐',icon:'food',cat:'food',title:'水邊最高豬肉湯飯廣安店',detail:'釜山必吃豬肉湯飯'},
+    {id:5,time:'夜晚',icon:'sight',cat:'sight',title:'廣安里海邊散步',detail:'All Sunday Bagel 廣安店｜UNBENT COFFEE 舒芙蕾'},
+  ]},
+  {label:'Day 02 · 週三',date:'6月17日',theme:'斜坡滑車 · 海東龍宮寺',items:[
+    {id:1,time:'早餐',icon:'food',cat:'food',title:'Egg Drop 早餐 / Allday 貝果',detail:''},
+    {id:2,time:'09:00',icon:'ticket',cat:'sight',title:'Skyline Luge 斜坡滑車 🎫',detail:'奧西利亞站 · 可玩兩次（通行證）'},
+    {id:3,time:'下午',icon:'sight',cat:'sight',title:'海東龍宮寺',detail:'部分整修中，仍值得一訪'},
+    {id:4,time:'下午',icon:'shop',cat:'shop',title:'東釜山 Outlet',detail:''},
+    {id:5,time:'夕陽',icon:'sight',cat:'sight',title:'廣安大橋夕陽',detail:''},
+    {id:6,time:'16:00',icon:'food',cat:'food',title:'83 燒肉 廣安里站',detail:'📍 수영구 민락본동로19번길 59 1F · 🕓 16:00–00:30'},
+  ]},
+  {label:'Day 03 · 週四',date:'6月18日',theme:'新世界 Spa Land · 膠囊列車',items:[
+    {id:1,time:'09:00',icon:'food',cat:'food',title:'Working Holiday 早午餐',detail:'📍 수영구 광안해변로 235 3층（Olive Young 廣安店 3F）'},
+    {id:2,time:'上午',icon:'shop',cat:'shop',title:'新世界百貨 신세계백화점',detail:'Centum City 站 · Snow Peak / 國家地理 / Kodak'},
+    {id:3,time:'上午',icon:'culture',cat:'culture',title:'新世界 Spa Land 🎫',detail:'4 號門，可待 4 小時（通行證）'},
+    {id:4,time:'午餐',icon:'food',cat:'food',title:'31cm 海鮮刀削麵 / 海雲臺伽倻小麥麵',detail:''},
+    {id:5,time:'下午',icon:'shop',cat:'shop',title:'海理團路 해리단길 逛街',detail:'多特色小店'},
+    {id:6,time:'17:30',icon:'ticket',cat:'sight',title:'膠囊列車 스카이캡슐 🎫',detail:'尾浦站 → 青沙浦 · Diart Coffee 奶油麵包推薦'},
+    {id:7,time:'晚餐',icon:'food',cat:'food',title:'味贊王鹽烤肉海雲台店',detail:''},
+    {id:8,time:'宵夜',icon:'food',cat:'food',title:'橋村炸雞',detail:''},
+  ]},
+  {label:'Day 04 · 週五',date:'6月19日',theme:'松島纜車 · 西面移動',items:[
+    {id:1,time:'08:30',icon:'hotel',cat:'hotel',title:'退房 · 寄放行李',detail:'寄放行李於飯店後搭 Uber 出發'},
+    {id:2,time:'上午',icon:'sight',cat:'sight',title:'札嘎其市場 자갈치시장',detail:'地鐵至土城站 6 號出口'},
+    {id:3,time:'午間',icon:'sight',cat:'sight',title:'BIFF 廣場',detail:''},
+    {id:4,time:'下午',icon:'ticket',cat:'sight',title:'松島海上纜車 / 天空步道 🎫',detail:'송도해상케이블카'},
+    {id:5,time:'16:00',icon:'hotel',cat:'hotel',title:'移動至西面 · Urbanstay Seomyeon Check-in',detail:''},
+    {id:6,time:'下午',icon:'shop',cat:'shop',title:'樂天百貨 롯데백화점',detail:'西面站 7 號出口'},
+    {id:7,time:'晚餐',icon:'food',cat:'food',title:'三五亭蔘雞湯',detail:'步行 7 分鐘'},
+  ]},
+  {label:'Day 05 · 週六',date:'6月20日',theme:'影島探索 · Arte Museum',items:[
+    {id:1,time:'早上',icon:'car',cat:'transport',title:'Uber 前往影島',detail:'💡 穿搭建議：白色裙子 / 牛仔外套'},
+    {id:2,time:'10:00',icon:'coffee',cat:'food',title:'海景咖啡廳 Having Moment',detail:'2F 超美！建議 10:00 抵達'},
+    {id:3,time:'上午',icon:'sight',cat:'sight',title:'白淺灘文化村 흰여울문화마을',detail:'可泡腳 · 建議停留 2 小時 · 沿路有小店家'},
+    {id:4,time:'下午',icon:'culture',cat:'culture',title:'Arte Museum 🎫',detail:'超酷展覽！'},
+    {id:5,time:'午餐',icon:'food',cat:'food',title:'海女海鮮 / 明星一隻雞',detail:'⚠️ 海女海鮮建議不要點生的'},
+    {id:6,time:'晚餐',icon:'food',cat:'food',title:'鳳雛燉雞 Bongchu Braised Chicken',detail:''},
+    {id:7,time:'20:00',icon:'sight',cat:'sight',title:'廣安大橋無人機表演',detail:'週六 20:00 / 22:00 場'},
+  ]},
+  {label:'Day 06 · 週日',date:'6月21日',theme:'購物日 · 返程',items:[
+    {id:1,time:'早午餐',icon:'food',cat:'food',title:'豬肉湯飯 / 元祖鮑魚粥',detail:''},
+    {id:2,time:'上午',icon:'culture',cat:'culture',title:'汗蒸幕',detail:''},
+    {id:3,time:'下午',icon:'shop',cat:'shop',title:'樂天 Outlet 購物',detail:''},
+    {id:4,time:'下午',icon:'shop',cat:'shop',title:'Olive Young 採購伴手禮',detail:'貝果餅乾 / 高蛋白餅乾 / 碰糖餅乾\nAbib 面膜 / Zero 系列零食 / 優格葡萄乾\n鯷魚高湯包 / 扁可頌'},
+    {id:5,time:'17:00',icon:'car',cat:'transport',title:'飯店出發前往金海機場',detail:'Uber 約 40 分鐘 → 17:45 抵達'},
+    {id:6,time:'20:45',icon:'flight',cat:'transport',title:'IT607 PUS → TPE 返程',detail:'22:10 抵達桃園機場'},
+  ]},
+];
+
+let luggageData=[
+  {id:'doc',title:'證件 & 票券',items:[
+    {id:1,text:'護照（有效期 6 個月以上）',done:false},
+    {id:2,text:'機票訂位代號 I96W8D',done:false},
+    {id:3,text:'海外旅平險（2人）$1,300',done:false},
+    {id:4,text:'韓國入境申請表（3天前填寫）',done:false},
+    {id:5,text:'釜山通行證 Big5 × 2',done:false},
+    {id:6,text:'信用卡（台新玫瑰／Cube／富邦J）',done:false},
+  ]},
+  {id:'tech',title:'通訊 & 電子',items:[
+    {id:1,text:'ESIM × 2（蝦皮兌換）',done:false},
+    {id:2,text:'韓國插座轉接頭',done:false},
+    {id:3,text:'延長線',done:false},
+    {id:4,text:'行動電源',done:false},
+    {id:5,text:'手機充電線',done:false},
+    {id:6,text:'相機',done:false},
+  ]},
+  {id:'clothes',title:'衣物 & 配件',items:[
+    {id:1,text:'後背包',done:false},
+    {id:2,text:'側包',done:false},
+    {id:3,text:'折疊行李袋 × 2',done:false},
+    {id:4,text:'衣服壓縮袋',done:false},
+    {id:5,text:'輕薄外套（海風用）',done:false},
+    {id:6,text:'雨具',done:false},
+    {id:7,text:'影島穿搭：白色裙子 / 牛仔外套',done:false},
+  ]},
+  {id:'care',title:'盥洗 & 保養',items:[
+    {id:1,text:'防曬乳',done:false},
+    {id:2,text:'保濕面膜',done:false},
+    {id:3,text:'個人藥物',done:false},
+    {id:4,text:'OK繃 / 小藥包',done:false},
+    {id:5,text:'濕紙巾',done:false},
+  ]},
+  {id:'misc',title:'其他',items:[
+    {id:1,text:'大保冷袋（買食物帶回）',done:false},
+    {id:2,text:'夾鏈袋（購物分裝）',done:false},
+    {id:3,text:'現金台幣（換韓幣用）',done:false},
+    {id:4,text:'耳機',done:false},
+  ]},
+];
+
+const expenses=[
+  {name:'機票（一人來回）',amount:12910,status:'paid'},
+  {name:'住宿 廣安 6/16–6/19',amount:8405,status:'paid',note:'6/7 扣款'},
+  {name:'住宿 西面 6/19–6/21',amount:3835,status:'paid',note:'6/12 扣款'},
+  {name:'釜山通行證 Big5 × 2',amount:2768,status:'paid'},
+  {name:'ESIM × 2',amount:1148,status:'pending'},
+  {name:'旅平險 × 2',amount:1300,status:'pending'},
+];
+
+const todos=['下載 Smart Pass（回國通關較快）','三天前填寫入境申請 e-arrivalcard.go.kr','ESIM 在蝦皮兌換使用','下載 Tmoney App','下載 Naver Map','訂膠囊列車票（5/19 週二 06:00 開放）','購買旅平險','準備韓元現金'];
+const todoState=todos.map(()=>false);
+
+// ============ TIME SORT ============
+function timeToMins(s){
+  const m=s.match(/(\d{1,2}):(\d{2})/);
+  if(m)return parseInt(m[1])*60+parseInt(m[2]);
+  const kw={'早餐':480,'早午餐':540,'早上':480,'上午':600,'午餐':720,'午間':720,'下午':840,'傍晚':1020,'夕陽':1020,'晚餐':1080,'晚間':1080,'夜晚':1200,'宵夜':1260,'出關後':1380};
+  for(const[k,v]of Object.entries(kw))if(s.includes(k))return v;
+  return 9999;
+}
+function sortItems(items){return [...items].sort((a,b)=>timeToMins(a.time)-timeToMins(b.time));}
+
+// ============ RENDER ============
+function renderItinerary(){
+  const nav=document.getElementById('day-nav');
+  if(!nav)return;
+  nav.innerHTML=itineraryData.map((d,i)=>`<button class="day-btn${i===currentDay?' active':''}" onclick="showDay(${i})">Day ${i+1}<br><small>${['6/16','6/17','6/18','6/19','6/20','6/21'][i]||''}</small></button>`).join('');
+  const cont=document.getElementById('itinerary-content');
+  if(!cont)return;
+  cont.innerHTML=itineraryData.map((day,di)=>{
+    const tl=day.items.map((item)=>{
+      const catCls=CAT_TAGS[item.cat]||'sight';
+      const catLabel={food:'餐飲',hotel:'住宿',sight:'景點',shop:'購物',transport:'交通',culture:'文化',ticket:'景點'}[item.cat]||'行程';
+      return`<div class="tl-item">
+        <div class="tl-time">${item.time}</div>
+        <div class="tl-icon">${ICONS[item.icon]||ICONS.sight}</div>
+        <div class="tl-body">
+          <div class="tl-title">${item.title}</div>
+          ${item.detail?`<div class="tl-detail">${item.detail}</div>`:''}
+        </div>
+        <span class="tl-tag ${catCls}">${catLabel}</span>
+      </div>`;
+    }).join('');
+    return`<div id="day-${di}" class="day-content${di===currentDay?' active':''}">
+      <div class="day-header">
+        <div class="day-header-left">
+          <div class="day-label">${day.label}</div>
+          <div class="day-date">${day.date}</div>
+          <div class="day-theme">${day.theme}</div>
+        </div>
+        <div class="day-num">${String(di+1).padStart(2,'0')}</div>
+      </div>
+      <div class="timeline">${tl}</div>
+      <div class="add-item-wrap">
+        <button class="add-item-btn" onclick="openItemModal({mode:'itinerary',dayIdx:${di},isNew:true})">＋ 新增行程</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+function showDay(idx){
+  currentDay=idx;
+  document.querySelectorAll('.day-btn').forEach((b,i)=>b.classList.toggle('active',i===idx));
+  document.querySelectorAll('.day-content').forEach((c,i)=>c.classList.toggle('active',i===idx));
+  if(drawerMode==='itinerary')renderDrawer();
+}
+function renderLuggage(){
+  const wrap=document.getElementById('luggage-content');
+  if(!wrap)return;
+  wrap.innerHTML=luggageData.map((sec,si)=>{
+    const items=sec.items.map((item,ii)=>`
+      <li class="check-item">
+        <div class="check-box${item.done?' checked':''}" onclick="toggleCheck(${si},${ii})"></div>
+        <span class="check-label${item.done?' done':''}" onclick="toggleCheck(${si},${ii})">${item.text}</span>
+      </li>`).join('');
+    return`<div class="lug-section">
+      <div class="lug-section-header"><span class="lug-section-title">${sec.title}</span></div>
+      <ul class="checklist">${items}</ul>
+      <div class="add-check-row">
+        <input class="add-check-input" id="lug-inp-${si}" placeholder="新增物品">
+        <button class="add-check-btn" onclick="addLugItem(${si})">新增</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+function toggleCheck(si,ii){
+  luggageData[si].items[ii].done=!luggageData[si].items[ii].done;
+  renderLuggage();
+  if(drawerMode==='luggage')renderDrawer();
+  syncToFirebase();
+}
+function addLugItem(si){
+  const inp=document.getElementById(`lug-inp-${si}`);
+  if(!inp||!inp.value.trim())return;
+  luggageData[si].items.push({id:Date.now(),text:inp.value.trim(),done:false});
+  inp.value='';
+  renderLuggage();
+  if(drawerMode==='luggage')renderDrawer();
+  syncToFirebase();
+}
+function renderBudget(){
+  const tbody=document.getElementById('budget-tbody');
+  if(!tbody)return;
+  let paid=0,pending=0;
+  tbody.innerHTML=expenses.map((e,i)=>{
+    e.status==='paid'?paid+=e.amount:pending+=e.amount;
+    return`<tr><td>${e.name}${e.note?`<br><span class="note">${e.note}</span>`:''}</td><td class="amount">$${e.amount.toLocaleString()}</td><td><span class="status-${e.status}">${e.status==='paid'?'✅ 已付':'⏳ 待付'}</span></td><td><button onclick="delExpense(${i})" style="background:none;border:none;color:var(--taupe);cursor:pointer;font-size:.85rem;">✕</button></td></tr>`;
+  }).join('');
+  const sp=document.getElementById('stat-paid'),spe=document.getElementById('stat-pending'),st=document.getElementById('stat-total');
+  if(sp)sp.textContent='$'+paid.toLocaleString();
+  if(spe)spe.textContent='$'+pending.toLocaleString();
+  if(st)st.textContent='$'+(paid+pending).toLocaleString();
+}
+function renderTodos(){
+  const wrap=document.getElementById('todo-list');
+  if(!wrap)return;
+  const ul=document.createElement('ul');ul.className='checklist';
+  todos.forEach((t,i)=>{
+    const li=document.createElement('li');li.className='check-item';
+    li.innerHTML=`<div class="check-box${todoState[i]?' checked':''}" onclick="toggleTodo(${i})"></div><span class="check-label${todoState[i]?' done':''}" onclick="toggleTodo(${i})">${t}</span><button onclick="delTodo(${i})" style="background:none;border:none;color:var(--taupe);cursor:pointer;font-size:.9rem;margin-left:auto;">✕</button>`;
+    ul.appendChild(li);
+  });
+  wrap.innerHTML='';wrap.appendChild(ul);
+}
+
+// ============ DRAWER ============
+function openDrawer(mode){
+  drawerMode=mode;
+  document.getElementById('edit-backdrop').classList.add('open');
+  document.getElementById('edit-drawer').classList.add('open');
+  const addBtn=document.getElementById('drawer-add-btn');
+  if(mode==='itinerary'){
+    document.getElementById('drawer-title').textContent='行程編輯 Day '+(currentDay+1);
+    addBtn.textContent='＋ 新增行程';addBtn.style.display='';
+    addBtn.onclick=()=>openItemModal({mode:'itinerary',dayIdx:currentDay,isNew:true});
+  } else {
+    document.getElementById('drawer-title').textContent='行李清單編輯';
+    addBtn.style.display='none';
+  }
+  renderDrawer();
+}
+function closeDrawer(){
+  document.getElementById('edit-backdrop').classList.remove('open');
+  document.getElementById('edit-drawer').classList.remove('open');
+  drawerMode=null;
+}
+function renderDrawer(){
+  const body=document.getElementById('drawer-body');
+  if(!body)return;
+  if(drawerMode==='itinerary'){
+    document.getElementById('drawer-title').textContent='行程編輯 Day '+(currentDay+1);
+    const day=itineraryData[currentDay];
+    body.innerHTML=day.items.map((item,ii)=>`
+      <div class="drawer-item">
+        <div class="d-icon">${ICONS[item.icon]||ICONS.sight}</div>
+        <div class="d-info"><div class="d-title">${item.title}</div><div class="d-sub">${item.time}</div></div>
+        <div class="d-actions">
+          <button class="d-btn" onclick="moveTlItem(${currentDay},${ii},-1)">↑</button>
+          <button class="d-btn" onclick="moveTlItem(${currentDay},${ii},1)">↓</button>
+          <button class="d-btn" onclick="openItemModal({mode:'itinerary',dayIdx:${currentDay},itemIdx:${ii},isNew:false})">✏</button>
+          <button class="d-btn del" onclick="deleteTlItem(${currentDay},${ii})">🗑</button>
+        </div>
+      </div>`).join('');
+  } else if(drawerMode==='luggage'){
+    body.innerHTML=luggageData.map((sec,si)=>`
+      <div class="drawer-sec-label">${sec.title}</div>
+      ${sec.items.map((item,ii)=>`
+        <div class="drawer-item">
+          <div class="d-icon" style="background:${item.done?'var(--accent)':'var(--sand)'};">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="${item.done?'white':'currentColor'}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="d-info"><div class="d-title" style="${item.done?'text-decoration:line-through;color:var(--text-light)':''}">${item.text}</div></div>
+          <div class="d-actions">
+            <button class="d-btn" onclick="moveLugItem(${si},${ii},-1)">↑</button>
+            <button class="d-btn" onclick="moveLugItem(${si},${ii},1)">↓</button>
+            <button class="d-btn" onclick="openItemModal({mode:'luggage',secIdx:${si},itemIdx:${ii},isNew:false})">✏</button>
+            <button class="d-btn del" onclick="deleteLugItem(${si},${ii})">🗑</button>
+          </div>
+        </div>`).join('')}
+      <div style="padding:.4rem 1.4rem .6rem;display:flex;gap:.4rem;">
+        <input class="add-check-input" id="dradd-${si}" placeholder="新增至 ${sec.title}" style="font-size:.75rem;padding:.3rem .6rem;">
+        <button class="add-check-btn" style="font-size:.72rem;padding:.3rem .7rem;" onclick="drawerAddLug(${si})">新增</button>
+      </div>`).join('');
+  }
+}
+function moveTlItem(dayIdx,ii,dir){
+  const items=itineraryData[dayIdx].items;
+  const ni=ii+dir;if(ni<0||ni>=items.length)return;
+  [items[ii],items[ni]]=[items[ni],items[ii]];
+  renderItinerary();renderDrawer();syncToFirebase();
+}
+function deleteTlItem(dayIdx,ii){
+  if(!confirm('確定刪除此行程？'))return;
+  itineraryData[dayIdx].items.splice(ii,1);
+  renderItinerary();renderDrawer();syncToFirebase();
+}
+function moveLugItem(si,ii,dir){
+  const items=luggageData[si].items;
+  const ni=ii+dir;if(ni<0||ni>=items.length)return;
+  [items[ii],items[ni]]=[items[ni],items[ii]];
+  renderLuggage();renderDrawer();syncToFirebase();
+}
+function deleteLugItem(si,ii){
+  if(!confirm('確定刪除此項目？'))return;
+  luggageData[si].items.splice(ii,1);
+  renderLuggage();renderDrawer();syncToFirebase();
+}
+function drawerAddLug(si){
+  const inp=document.getElementById(`dradd-${si}`);
+  if(!inp||!inp.value.trim())return;
+  luggageData[si].items.push({id:Date.now(),text:inp.value.trim(),done:false});
+  inp.value='';renderLuggage();renderDrawer();syncToFirebase();
+}
+
+// ============ ITEM MODAL ============
+function openItemModal(ctx){
+  editingCtx=ctx;
+  const overlay=document.getElementById('item-modal');
+  const fields=document.getElementById('item-modal-fields');
+  overlay.classList.add('open');
+  if(ctx.mode==='itinerary'){
+    document.getElementById('item-modal-title').textContent=ctx.isNew?'新增行程':'編輯行程';
+    const item=ctx.isNew?{time:'',icon:'sight',cat:'sight',title:'',detail:''}:itineraryData[ctx.dayIdx].items[ctx.itemIdx];
+    selectedIcon=item.icon||'sight';
+    const iconPicker=Object.keys(ICONS).map(k=>`<div class="icon-opt${k===selectedIcon?' sel':''}" onclick="selectIcon('${k}',this)">${ICONS[k]}<span>${ICON_LABELS[k]}</span></div>`).join('');
+    fields.innerHTML=`
+      <div class="modal-field"><label>時間</label><input type="text" id="mf-time" placeholder="例：09:00 或 下午" value="${item.time}"></div>
+      <div class="modal-field"><label>圖示</label><div class="icon-picker-grid">${iconPicker}</div></div>
+      <div class="modal-field"><label>標題</label><input type="text" id="mf-title" placeholder="行程名稱" value="${item.title}"></div>
+      <div class="modal-field"><label>詳細說明（選填）</label><textarea id="mf-detail">${item.detail}</textarea></div>
+      <div class="modal-field"><label>類型</label><select id="mf-cat">
+        ${['food','sight','shop','hotel','transport','culture'].map(c=>`<option value="${c}"${item.cat===c?' selected':''}>${{food:'餐飲',sight:'景點',shop:'購物',hotel:'住宿',transport:'交通',culture:'文化'}[c]}</option>`).join('')}
+      </select></div>`;
+  } else {
+    const item=ctx.isNew?{text:''}:luggageData[ctx.secIdx].items[ctx.itemIdx];
+    document.getElementById('item-modal-title').textContent=ctx.isNew?'新增物品':'編輯物品';
+    fields.innerHTML=`<div class="modal-field"><label>物品名稱</label><input type="text" id="mf-lugtext" value="${item.text}"></div>`;
+  }
+}
+function selectIcon(key,el){selectedIcon=key;document.querySelectorAll('.icon-opt').forEach(e=>e.classList.remove('sel'));el.classList.add('sel');}
+function closeItemModal(){document.getElementById('item-modal').classList.remove('open');editingCtx=null;}
+function saveItemModal(){
+  const ctx=editingCtx;if(!ctx)return;
+  if(ctx.mode==='itinerary'){
+    const time=document.getElementById('mf-time').value.trim();
+    const title=document.getElementById('mf-title').value.trim();
+    const detail=document.getElementById('mf-detail').value.trim();
+    const cat=document.getElementById('mf-cat').value;
+    if(!title)return;
+    const newItem={id:Date.now(),time,icon:selectedIcon,cat,title,detail};
+    if(ctx.isNew){itineraryData[ctx.dayIdx].items.push(newItem);}
+    else{Object.assign(itineraryData[ctx.dayIdx].items[ctx.itemIdx],newItem);}
+    itineraryData[ctx.dayIdx].items=sortItems(itineraryData[ctx.dayIdx].items);
+  } else {
+    const text=document.getElementById('mf-lugtext').value.trim();
+    if(!text)return;
+    if(ctx.isNew){luggageData[ctx.secIdx].items.push({id:Date.now(),text,done:false});}
+    else{luggageData[ctx.secIdx].items[ctx.itemIdx].text=text;}
+  }
+  closeItemModal();renderItinerary();renderLuggage();
+  if(drawerMode)renderDrawer();
+  syncToFirebase();
+}
+
+// ============ BUDGET ============
+function addExpense(){
+  const name=document.getElementById('exp-name').value;
+  const amount=parseInt(document.getElementById('exp-amount').value)||0;
+  const status=document.getElementById('exp-status').value;
+  if(!name||!amount)return;
+  expenses.push({name,amount,status});
+  document.getElementById('exp-name').value='';document.getElementById('exp-amount').value='';
+  renderBudget();syncToFirebase();
+}
+function delExpense(i){expenses.splice(i,1);renderBudget();syncToFirebase();}
+const RATE=43.5;
+function calcExchange(from){
+  if(from==='twd'){const v=parseFloat(document.getElementById('twd-input').value);document.getElementById('krw-input').value=v?Math.round(v*RATE):'';document.getElementById('twd-result').textContent=v?`≈ ₩${Math.round(v*RATE).toLocaleString()}`:'';
+  }else{const v=parseFloat(document.getElementById('krw-input').value);document.getElementById('twd-input').value=v?(v/RATE).toFixed(0):'';document.getElementById('krw-result').textContent=v?`≈ NT$${(v/RATE).toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,',')}`:'';}
+}
+
+// ============ TODOS & MEMO ============
+function toggleTodo(i){todoState[i]=!todoState[i];renderTodos();syncToFirebase();}
+function delTodo(i){todos.splice(i,1);todoState.splice(i,1);renderTodos();syncToFirebase();}
+function addTodo(){
+  const v=document.getElementById('todo-input').value.trim();
+  if(!v)return;todos.push(v);todoState.push(false);
+  document.getElementById('todo-input').value='';renderTodos();syncToFirebase();
+}
+function saveMemo(){syncToFirebase();const btn=document.getElementById('memo-save-btn');if(btn){btn.textContent='儲存中...';setTimeout(()=>btn.textContent='儲存備忘錄',1500);}}
+function debouncedMemoSync(){clearTimeout(memoTimer);memoTimer=setTimeout(syncToFirebase,2000);}
+
+// ============ NAV ============
+function showPage(name){
+  currentPage=name;
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+name).classList.add('active');
+  document.querySelectorAll('.nav-tabs button').forEach((b,i)=>b.classList.toggle('active',['home','itinerary','luggage','budget','other'][i]===name));
+  closeDrawer();
+}
+
+// ============ FIREBASE INIT & REALTIME ============
+window.onload=()=>{
+  // First load data from Firebase
+  ROOT.once('value').then(snap=>{
+    const data=snap.val();
+    if(data){
+      loadFromSnapshot(data);
+    } else {
+      // First time: write default data
+      syncToFirebase();
+    }
+    renderAll();
+    setSyncPill('ok');
+    document.getElementById('loading-overlay').style.display='none';
+
+    // Listen for real-time updates from other family members
+    ROOT.on('value',snap=>{
+      if(pendingSync)return; // skip our own echo
+      const d=snap.val();
+      if(!d)return;
+      loadFromSnapshot(d);
+      renderAll();
+      if(drawerMode)renderDrawer();
+      setSyncPill('ok');
+    });
+  }).catch(err=>{
+    console.error('Firebase error:',err);
+    renderAll();
+    setSyncPill('offline');
+    document.getElementById('loading-overlay').style.display='none';
+  });
+
+  // Monitor connection status
+  DB.ref('.info/connected').on('value',snap=>{
+    if(!snap.val())setSyncPill('offline');
+  });
+};
+</script>
+</body>
+</html>
